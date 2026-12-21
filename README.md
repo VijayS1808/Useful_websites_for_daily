@@ -1,6 +1,6 @@
 # Useful Websites for Daily
 
-A browsable, topic-organized directory of useful websites. Open the live portal at **https://vijays1808.github.io/Useful_websites_for_daily/**.
+A browsable, topic-organized directory of useful websites. When GitHub Pages is enabled, the portal will be available at **https://vijays1808.github.io/Useful_websites_for_daily/**.
 
 The portal is a lightweight static site: search by name or topic, filter by category, and open links in a new tab. No build step or external packages are required.
 
@@ -48,11 +48,13 @@ Open `index.html` in a browser. The page is self-contained and works without a s
 
 ## Publish with GitHub Pages
 
-This repository is configured to publish from the `master` branch at the repository root. Once GitHub Pages is enabled in the repository settings, the portal is available at:
+To publish the portal, enable GitHub Pages in the repository settings:
 
-`https://vijays1808.github.io/Useful_websites_for_daily/`
+1. Open **Settings → Pages**.
+2. Choose **Deploy from a branch**, select `master` and `/ (root)`, then save.
+3. After the first deployment, visit `https://vijays1808.github.io/Useful_websites_for_daily/`.
 
-To publish manually, open **Settings → Pages**, choose **Deploy from a branch**, select `master` and `/ (root)`, then save.
+This session could not enable Pages because the GitHub App lacks repository Pages-settings permission.
 
 ## Contributing
 
