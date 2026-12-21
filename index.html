@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f9ff">
-  <meta name="description" content="A hand-picked directory of useful AI, work, learning, and developer websites.">
+  <meta name="theme-color" content="#0a0f1b">
+  <meta name="description" content="A curated directory of useful websites for AI, work, learning, productivity, and development.">
   <title>Useful Websites — Your everyday web toolkit</title>
   <style>
     :root {
-      color-scheme: light;
-      --ink: #122443;
-      --muted: #62728c;
-      --blue: #2868e8;
-      --blue-dark: #1748b5;
-      --line: #e4ecf7;
-      --surface: rgba(255, 255, 255, .86);
-      --shadow: 0 16px 42px rgba(32, 75, 145, .09);
+      color-scheme: dark;
+      --ink: #edf2ff;
+      --muted: #a5b1c8;
+      --blue: #8cb4ff;
+      --blue-dark: #a9c5ff;
+      --line: #26334b;
+      --surface: rgba(20, 27, 42, .88);
+      --shadow: 0 18px 52px rgba(0, 0, 0, .28);
     }
 
     * { box-sizing: border-box; }
@@ -25,9 +25,9 @@
       min-height: 100vh;
       color: var(--ink);
       background:
-        radial-gradient(ellipse at 12% 0%, rgba(108, 169, 255, .17), transparent 38rem),
-        radial-gradient(ellipse at 100% 20%, rgba(163, 205, 255, .2), transparent 34rem),
-        #f6f9fe;
+        radial-gradient(ellipse at 12% 0%, rgba(74, 113, 207, .18), transparent 38rem),
+        radial-gradient(ellipse at 100% 20%, rgba(98, 68, 173, .16), transparent 34rem),
+        #0a0f1b;
       font: 16px/1.55 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
 
@@ -73,17 +73,23 @@
 
     .top-link:hover { color: var(--blue); }
 
+    .top-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
     .hero {
       position: relative;
       overflow: hidden;
       margin: 24px 0 30px;
       padding: clamp(32px, 6vw, 68px);
-      border: 1px solid rgba(255, 255, 255, .9);
+      border: 1px solid rgba(124, 151, 205, .2);
       border-radius: 30px;
       background:
-        linear-gradient(115deg, rgba(255, 255, 255, .96), rgba(235, 244, 255, .91)),
-        #fff;
-      box-shadow: var(--shadow), inset 0 1px 0 #fff;
+        linear-gradient(115deg, rgba(23, 33, 54, .96), rgba(18, 27, 45, .93)),
+        #111827;
+      box-shadow: var(--shadow), inset 0 1px 0 rgba(255, 255, 255, .06);
     }
 
     .hero::after {
@@ -320,6 +326,48 @@
     footer a { color: var(--blue-dark); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
 
+    .about {
+      margin: 0 0 34px;
+      padding: 26px 28px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(17, 24, 39, .7);
+    }
+
+    .about h2 { margin: 0 0 8px; font-size: 19px; letter-spacing: -.03em; }
+    .about p { max-width: 720px; margin: 0; color: var(--muted); font-size: 14px; }
+
+    .dark-surfaces .search,
+    .dark-surfaces .filter,
+    .dark-surfaces .card,
+    .dark-surfaces .empty {
+      border-color: #29364e;
+      background-color: #111a2b;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .16);
+    }
+
+    .dark-surfaces .filter { color: #bac6dc; }
+    .dark-surfaces .filter:hover { border-color: #536f9f; color: #c1d5ff; }
+    .dark-surfaces .filter[aria-pressed="true"] {
+      border-color: transparent;
+      color: #fff;
+      background: linear-gradient(135deg, #647ef7, #7858d6);
+      box-shadow: 0 5px 16px rgba(91, 100, 222, .25);
+    }
+    .dark-surfaces .search input { color: var(--ink); }
+    .dark-surfaces .search:focus-within { border-color: #748ce9; }
+    .dark-surfaces .card { background: rgba(17, 26, 43, .86); }
+    .dark-surfaces .card:hover {
+      border-color: #465c84;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, .27);
+    }
+    .dark-surfaces .category { color: #b7caff; background: #202e4a; }
+    .dark-surfaces .card-link { color: #a9c5ff; }
+    .dark-surfaces .card-link:hover { color: #d3e1ff; }
+    .dark-surfaces .empty { color: var(--muted); }
+    .dark-surfaces footer { border-color: #26334b; }
+    .dark-surfaces footer a { color: #a9c5ff; }
+
     @media (max-width: 850px) {
       .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
@@ -327,6 +375,8 @@
     @media (max-width: 580px) {
       .wrap { width: min(100% - 28px, 1120px); }
       .topbar { padding: 16px 0; }
+      .top-links { gap: 12px; }
+      .top-link { font-size: 12px; }
       .hero { margin: 16px 0 25px; padding: 32px 24px; border-radius: 23px; }
       .hero-copy { font-size: 15px; }
       .toolbar { align-items: stretch; flex-direction: column; gap: 12px; }
@@ -340,21 +390,24 @@
     }
   </style>
 </head>
-<body>
+<body class="dark-surfaces">
   <div class="wrap">
     <header class="topbar">
       <a class="brand" href="#" aria-label="Useful Websites home">
         <span class="brand-mark" aria-hidden="true">✦</span>
         <span>Useful Websites</span>
       </a>
-      <a class="top-link" href="https://github.com/VijayS1808/Useful_websites_for_daily" target="_blank" rel="noopener noreferrer">Suggest a website <span aria-hidden="true">↗</span></a>
+      <nav class="top-links" aria-label="Main navigation">
+        <a class="top-link" href="#about">About</a>
+        <a class="top-link" href="https://github.com/VijayS1808/Useful_websites_for_daily" target="_blank" rel="noopener noreferrer">Suggest a website <span aria-hidden="true">↗</span></a>
+      </nav>
     </header>
 
     <main>
       <section class="hero" aria-labelledby="page-title">
         <p class="eyebrow">A little more useful, every day</p>
         <h1 id="page-title">Your everyday<br><span>web toolkit.</span></h1>
-        <p class="hero-copy">A hand-picked collection of websites for discovering AI tools, getting work done, learning something new, and building on the web.</p>
+        <p class="hero-copy">A thoughtfully curated collection of tools and resources for creating with AI, finding work, learning new skills, staying productive, and building on the web.</p>
       </section>
 
       <section aria-labelledby="directory-title">
@@ -371,12 +424,13 @@
           <button class="filter" type="button" data-filter="ai">AI &amp; creativity</button>
           <button class="filter" type="button" data-filter="work">Jobs &amp; work</button>
           <button class="filter" type="button" data-filter="learn">Learning</button>
+          <button class="filter" type="button" data-filter="productivity">Productivity</button>
           <button class="filter" type="button" data-filter="dev">Developer tools</button>
           <button class="filter" type="button" data-filter="media">Media &amp; utilities</button>
         </div>
 
         <div class="results-line">
-          <span id="result-count" aria-live="polite">23 websites</span>
+          <span id="result-count" aria-live="polite">0 websites</span>
           <span>Curated by topic</span>
         </div>
 
@@ -496,13 +550,117 @@
             <p>Explore the open-source OmniVoice project.</p>
             <a class="card-link" href="https://github.com/k2-fsa/OmniVoice" target="_blank" rel="noopener noreferrer">View on GitHub <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </article>
+          <article class="card" data-category="ai">
+            <div class="card-top"><h3>ChatGPT</h3><span class="category">AI &amp; creativity</span></div>
+            <p>Ask questions, brainstorm, and get help with everyday tasks.</p>
+            <a class="card-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="ai">
+            <div class="card-top"><h3>Claude</h3><span class="category">AI &amp; creativity</span></div>
+            <p>Work with an AI assistant for writing, analysis, and coding.</p>
+            <a class="card-link" href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="ai">
+            <div class="card-top"><h3>Perplexity</h3><span class="category">AI &amp; creativity</span></div>
+            <p>Explore an AI-powered search and answer engine.</p>
+            <a class="card-link" href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="ai">
+            <div class="card-top"><h3>Hugging Face</h3><span class="category">AI &amp; creativity</span></div>
+            <p>Discover and share machine-learning models, datasets, and demos.</p>
+            <a class="card-link" href="https://huggingface.co/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="work">
+            <div class="card-top"><h3>LinkedIn Jobs</h3><span class="category">Jobs &amp; work</span></div>
+            <p>Find job openings and connect with professional opportunities.</p>
+            <a class="card-link" href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="work">
+            <div class="card-top"><h3>Remote OK</h3><span class="category">Jobs &amp; work</span></div>
+            <p>Browse remote job listings from companies around the world.</p>
+            <a class="card-link" href="https://remoteok.com/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="learn">
+            <div class="card-top"><h3>Khan Academy</h3><span class="category">Learning</span></div>
+            <p>Learn math, science, computing, and more with free lessons.</p>
+            <a class="card-link" href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="learn">
+            <div class="card-top"><h3>freeCodeCamp</h3><span class="category">Learning</span></div>
+            <p>Practice coding with free interactive lessons and projects.</p>
+            <a class="card-link" href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="learn">
+            <div class="card-top"><h3>Coursera</h3><span class="category">Learning</span></div>
+            <p>Explore courses and credentials from universities and companies.</p>
+            <a class="card-link" href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="productivity">
+            <div class="card-top"><h3>Notion</h3><span class="category">Productivity</span></div>
+            <p>Organize notes, projects, and team knowledge in one workspace.</p>
+            <a class="card-link" href="https://www.notion.so/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="productivity">
+            <div class="card-top"><h3>Todoist</h3><span class="category">Productivity</span></div>
+            <p>Capture tasks, plan your day, and keep track of projects.</p>
+            <a class="card-link" href="https://todoist.com/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="productivity">
+            <div class="card-top"><h3>Google Drive</h3><span class="category">Productivity</span></div>
+            <p>Store, share, and collaborate on files online.</p>
+            <a class="card-link" href="https://drive.google.com/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="productivity">
+            <div class="card-top"><h3>Trello</h3><span class="category">Productivity</span></div>
+            <p>Plan projects with flexible visual boards and task lists.</p>
+            <a class="card-link" href="https://trello.com/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="dev">
+            <div class="card-top"><h3>GitHub</h3><span class="category">Developer tools</span></div>
+            <p>Build and collaborate on software projects with version control.</p>
+            <a class="card-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="dev">
+            <div class="card-top"><h3>Stack Overflow</h3><span class="category">Developer tools</span></div>
+            <p>Find programming questions, answers, and community knowledge.</p>
+            <a class="card-link" href="https://stackoverflow.com/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="dev">
+            <div class="card-top"><h3>MDN Web Docs</h3><span class="category">Developer tools</span></div>
+            <p>Read reliable documentation for web technologies and APIs.</p>
+            <a class="card-link" href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="dev">
+            <div class="card-top"><h3>CodePen</h3><span class="category">Developer tools</span></div>
+            <p>Experiment with front-end code and share interactive demos.</p>
+            <a class="card-link" href="https://codepen.io/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="dev">
+            <div class="card-top"><h3>Vercel</h3><span class="category">Developer tools</span></div>
+            <p>Deploy web projects and explore tools for modern frontend development.</p>
+            <a class="card-link" href="https://vercel.com/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="media">
+            <div class="card-top"><h3>Photopea</h3><span class="category">Media &amp; utilities</span></div>
+            <p>Edit images in your browser with a powerful online editor.</p>
+            <a class="card-link" href="https://www.photopea.com/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
+          <article class="card" data-category="media">
+            <div class="card-top"><h3>TinyPNG</h3><span class="category">Media &amp; utilities</span></div>
+            <p>Compress PNG and JPEG images to reduce their file size.</p>
+            <a class="card-link" href="https://tinypng.com/" target="_blank" rel="noopener noreferrer">Visit website <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </article>
         </div>
         <p class="empty" id="empty-state">No websites match your search. Try another word or category.</p>
+      </section>
+      <section class="about" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About this directory</h2>
+        <p>A small, independent collection of useful websites, selected to make everyday browsing a little easier. Links open in a new tab; use search or the category filters to find what you need. Have a suggestion? <a href="https://github.com/VijayS1808/Useful_websites_for_daily" target="_blank" rel="noopener noreferrer">Contribute on GitHub ↗</a></p>
       </section>
     </main>
 
     <footer>
-      <p>Made to make your next useful find a little easier. <a href="https://github.com/VijayS1808/Useful_websites_for_daily" target="_blank" rel="noopener noreferrer">Contribute a link on GitHub ↗</a></p>
+      <p>Made to make your next useful find a little easier. <a href="#about">About</a> · <a href="https://github.com/VijayS1808/Useful_websites_for_daily" target="_blank" rel="noopener noreferrer">Contribute a link on GitHub ↗</a></p>
     </footer>
   </div>
 
@@ -541,6 +699,7 @@
     }
 
     search.addEventListener("input", updateDirectory);
+    updateDirectory();
   </script>
 </body>
 </html>
