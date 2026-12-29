@@ -9,6 +9,7 @@ The portal is a lightweight static site: search by name or topic, filter by cate
 - [Inferway](https://inferway.ai/)
 - [OmniGet](https://getomniget.com/)
 - [Reelipse](https://reelipse.com/)
+- [LobbyClip](https://www.lobbyclip.com/) - Two-photo duo video generation; paid with a limited trial.
 - [Google Flow](https://flow.google/about?pli=1)
 - [Free Claude Code](https://github.com/alishahryar1/free-claude-code)
 - [Google Antigravity](https://antigravity.google/)
