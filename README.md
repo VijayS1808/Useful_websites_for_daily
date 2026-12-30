@@ -60,6 +60,7 @@ The portal is a lightweight static site: search by name or topic, filter by cate
 
 ## Media & utilities
 
+- [Eat the Earth Guide: Utensil Calculator](https://www.eattheearthguide.fyi/upgrades) - Free English/Chinese browser calculator for calorie gaps across all 15 Eat the Earth utensils.
 - [GetInDevice](https://getindevice.com/)
 - [Camo Downloads](https://camo.com/downloads)
 - [Photopea](https://www.photopea.com/)
